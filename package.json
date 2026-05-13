@@ -1,0 +1,23 @@
+{
+  "name": "dtr-use",
+  "version": "1.0.0",
+  "description": "Agent skill for building R data analysis pipelines with DTR — a Rust tool that organizes R/tidyverse workflows as a directed acyclic graph",
+  "keywords": [
+    "pi-package",
+    "agent-skill",
+    "dtr",
+    "r",
+    "tidyverse",
+    "data-analysis",
+    "pipeline",
+    "dag"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Williambd/dtr-use"
+  },
+  "pi": {
+    "skills": ["./skills"]
+  }
+}
